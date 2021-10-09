@@ -1,15 +1,14 @@
-## Week 2 Tasks
-
-### Extending Todo list
+### 1) Extending Todo list
 
 - Todo list
 - Adding date to the note item
 - Creating a checked list page using bottom navigation bar
 
-[[/tasks_resources/week2/to_be_checked.png| To be checked UI]]
+<img src="https://github.com/computiq/flutter-course/blob/main/tasks_resources/week2/new_note.png" width="300">
+<img src="https://github.com/computiq/flutter-course/blob/main/tasks_resources/week2/to_be_checked.png" width="300">
 
-### Settings Page
+### 2) Settings Page
 
-- Designing the following UI pages (settings + details)
+- Designing the following UI pages (settings + details). When any item in the settings page is clicked, it should show the second (black) page using `Navigation`.
 
-[[/tasks_resources/week2/settings_page.webp| Settings - Details Pages]]
+<img src="https://github.com/computiq/flutter-course/blob/main/tasks_resources/week2/settings_page.webp" height="500">
