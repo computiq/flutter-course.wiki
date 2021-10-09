@@ -13,6 +13,8 @@ You can choose either task 1 or task 2 to design/implement
 
 <img src="https://github.com/computiq/flutter-course/blob/main/tasks_resources/week2/car-renting-uis.jpg" width="600">
 
+- You can use [waves.png](https://github.com/computiq/flutter-course/blob/main/tasks_resources/week2/car-renting-uis.jpg) image as the background for the top of the first page
+- You can use [freepingimg.com](https://freepngimg.com/cars) website to get transparent png cars
 
 ## Sessions Tasks
 
